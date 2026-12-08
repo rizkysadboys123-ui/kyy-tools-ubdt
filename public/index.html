@@ -4,13 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090811">
-<title>KYY TOOLS VIP</title>
+<title>KYY TOOLSV VIP</title>
 <meta name="description" content="KYY Tools — kumpulan generator, downloader, dan tools praktis dalam satu tempat.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Amiri:wght@400;700&display=swap">
-<style id="kyy-feature-layer">
-
+<style>
 :root{--bg:#f3efe6;--cd:#faf8f3;--in:#fffefb;--fg:#1d1b18;--mut:#7a7469;--ln:#dcd5c7;--ac:#d9603b;--er:#c9402a;--ok:#3f6b2a;--dk:#1d1b18;--dkf:#faf8f3}
 :root.d{--bg:#151412;--cd:#1d1b19;--in:#171513;--fg:#f1ece2;--mut:#9d978a;--ln:#33302b;--ac:#e0693f;--er:#ef6a52;--ok:#9fc47f;--dk:#f1ece2;--dkf:#151412}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -371,8 +370,9 @@ a.li:hover{border-color:var(--fg)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
-</style>
-<style>
+
+/* ===== CSS asli KYY dipertahankan di bawah ===== */
+
 :root{color-scheme:dark;--bg:#090811;--cd:#12101d;--in:#0e0c17;--fg:#f4f0ff;--mut:#a29bb8;--ln:#29243b;--ac:#a78bfa;--er:#ff718c;--ok:#8ee6b1;--dk:#a78bfa;--dkf:#100c1c}
 :root.d{color-scheme:light;--bg:#f5f2fc;--cd:#fff;--in:#faf8ff;--fg:#211a35;--mut:#756d88;--ln:#e4dff0;--ac:#7650d8;--er:#c9405d;--ok:#267b52;--dk:#211a35;--dkf:#fff}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -626,7 +626,7 @@ main{position:relative;z-index:2}
     <button class="ghost" id="theme" aria-label="Tema"><i data-lucide="sun"></i></button>
   </header>
   <div id="view"></div>
-  <footer class="ft">KYY Tools <span>•</span> Premium Digital Toolkit</footer>
+  <footer class="ft">KYY Tools <span>•</span> Crafted with <b>KYY Tools</b></footer>
 </main>
 <div id="toast"></div>
 <script>
@@ -1104,16 +1104,16 @@ gen:j=>{
 /* ===== daftar tools ===== */
 const IMG='img',LK='link';
 const T=[
-{id:'fakeffduo',c:'Generator',n:'Fake FF Duo',i:'users',p:'/fakeffduo',kind:'img',f:[{k:'nickname1',l:'Nickname 1',ph:'kyy'},{k:'nickname2',l:'Nickname 2',ph:'kyy tools'}]},
+{id:'fakeffduo',c:'Generator',n:'Fake FF Duo',i:'users',p:'/fakeffduo',kind:'img',f:[{k:'nickname1',l:'Nickname 1',ph:'KYY Tools'},{k:'nickname2',l:'Nickname 2',ph:'kyy'}]},
 {id:'fakeff',c:'Generator',n:'Fake FF Solo',i:'user',p:'/fakeff',kind:'img',f:[{k:'usn',l:'Username',ph:'KYY Tools'}]},
 {id:'wmp1',c:'Generator',n:'WMP 1',i:'message-square-text',p:'/wmp1',kind:'img',f:[{k:'text',l:'Teks (pisah dengan |)',ph:'ngapain cemburu|kan|cuman sebatas|teman'}]},
 {id:'wmp2',c:'Generator',n:'WMP 2',i:'message-square-quote',p:'/wmp2',kind:'img',f:[{k:'text',l:'Teks (pisah dengan |)',ph:'ngapain cemburu|kan|cuman sebatas|teman'}]},
-{id:'nokia',c:'Generator',n:'Nokia',i:'smartphone',p:'/nokia',kind:'img',f:[{k:'text',l:'Teks',ph:'kata-kata hari ini'},{k:'from',l:'Dari',ph:'kyy'},{k:'date',l:'Tanggal',d:today},{k:'time',l:'Jam',d:()=>hm(':')},{k:'title',l:'Judul',ph:'kyy'}]},
+{id:'nokia',c:'Generator',n:'Nokia',i:'smartphone',p:'/nokia',kind:'img',f:[{k:'text',l:'Teks',ph:'kata-kata hari ini'},{k:'from',l:'Dari',ph:'KYY Tools'},{k:'date',l:'Tanggal',d:today},{k:'time',l:'Jam',d:()=>hm(':')},{k:'title',l:'Judul',ph:'KYY Tools'}]},
 {id:'iqc',c:'Generator',n:'IQC',i:'message-circle',p:'/api/canvas/iqc',kind:'img',f:[{k:'text',l:'Teks',ph:'Tess wok'}]},
 {id:'iqcdark',c:'Generator',n:'IQC Dark',i:'moon',p:'/iqc-dark',kind:'img',f:[{k:'text',l:'Teks',ph:'aku lucu gak?'},{k:'time',l:'Jam',d:()=>hm('.')},{k:'url',l:'Foto profil',t:IMG}]},
-{id:'ttqc',c:'Generator',n:'TTQC',i:'music-2',p:'/ttqc',kind:'img',f:[{k:'url',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'KYY Tools'},{k:'text',l:'Teks',ph:'halo gua kyy'}]},
+{id:'ttqc',c:'Generator',n:'TTQC',i:'music-2',p:'/ttqc',kind:'img',f:[{k:'url',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'KYY Tools'},{k:'text',l:'Teks',ph:'halo gua KYY'}]},
 {id:'qcwa',c:'Generator',n:'QC WhatsApp',i:'message-square',p:'/qcwa',kind:'img',f:[{k:'usn',l:'Username',ph:'raja iblis'},{k:'phone',l:'Nomor',ph:'6287876034799'},{k:'pp',l:'Foto profil',t:IMG},{k:'text',l:'Teks',ph:'btw ini my bini gw'},{k:'mode',l:'Mode',t:'sel',o:['light','dark']},{k:'tag',l:'Tag',ph:'ara-ara'},{k:'img',l:'Gambar',t:IMG,opt:1}]},
-{id:'igstory',c:'Generator',n:'Instagram Story',i:'camera',p:'/igstory-img',kind:'img',f:[{k:'photo',l:'Foto story',t:IMG},{k:'avatar',l:'Avatar',t:IMG},{k:'usn',l:'Username',ph:'kyy tools'},{k:'name',l:'Nama',ph:'KYY'}]},
+{id:'igstory',c:'Generator',n:'Instagram Story',i:'camera',p:'/igstory-img',kind:'img',f:[{k:'photo',l:'Foto story',t:IMG},{k:'avatar',l:'Avatar',t:IMG},{k:'usn',l:'Username',ph:'kyytools'},{k:'name',l:'Nama',ph:'KYY Tools'}]},
 {id:'fakecall',c:'Generator',n:'Fake Call',i:'phone-call',p:'/fakecall',kind:'img',f:[{k:'ppurl',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'KYY Tools'},{k:'duration',l:'Durasi',ph:'19.45'}]},
 {id:'toqr',c:'Generator',n:'To QR',i:'qr-code',p:'/tools/toqr',kind:'img',f:[{k:'url',l:'URL (bisa upload gambar)',t:IMG,ph:'https://...'}]},
 {id:'tiktok',c:'Downloader',n:'TikTok',i:'video',p:'/api/snaptik/',kind:'json',parse:P.tt,f:[{k:'url',l:'Link TikTok',t:LK,ph:'https://vt.tiktok.com/...'}]},
@@ -1157,13 +1157,28 @@ async function run(t,v){
     throw e;
   }
   const ct=r.headers.get('content-type')||'';
+  const friendlyApiError=(status,detail='')=>{
+    let message=detail;
+    if(status===429)message='Terlalu banyak permintaan. Silakan tunggu sebentar sebelum mencoba lagi.';
+    else if(status>=500)message='Server sedang mengalami gangguan. Silakan coba lagi beberapa saat.';
+    else if(status===408)message='Permintaan terlalu lama diproses. Periksa koneksi lalu coba lagi.';
+    else if(status===401||status===403)message='Akses ditolak oleh server. Periksa izin atau sesi akun.';
+    else if(!message)message='Permintaan belum berhasil. Periksa isian lalu coba lagi.';
+    const err=new Error(message);
+    err.retryDelay=status===429?15:(status>=500?5:0);
+    return err;
+  };
   if(t.kind==='img'){
     if(r.ok&&ct.startsWith('image/'))return{blob:await r.blob()};
-    let m='';try{const j=await r.json();m=j.message||j.error||''}catch{}
-    throw new Error((typeof m==='string'&&m)||'Gagal membuat gambar (HTTP '+r.status+')');
+    let j={};try{j=await r.json()}catch{}
+    const detail=j.message||j.error||j.msg||'';
+    throw friendlyApiError(Number(j.http_status||j.code)||r.status,typeof detail==='string'?detail:'');
   }
-  let j;try{j=await r.json()}catch{throw new Error('Respons bukan JSON (HTTP '+r.status+')')}
-  if(!r.ok||j.status===false||j.ok===false){const e=j.message||j.error||j.msg;throw new Error(typeof e==='string'&&e?e:'Gagal (HTTP '+r.status+')')}
+  let j;try{j=await r.json()}catch{throw friendlyApiError(r.status,'Server mengirim respons yang tidak valid.')}
+  if(!r.ok||j.status===false||j.ok===false){
+    const e=j.message||j.error||j.msg||'';
+    throw friendlyApiError(Number(j.http_status||j.code)||r.status,typeof e==='string'?e:'');
+  }
   return{m:t.parse(j)};
 }
 
@@ -1240,8 +1255,21 @@ function tool(t){
       const r=await run(t,v);out.innerHTML='';
       r.src?showImg(null,t,out,r.src):r.blob?showImg(r.blob,t,out):show(r.m,out);
     }catch(err){
+      const delay=Math.max(0,Number(err.retryDelay)||0);
       out.innerHTML=`<div class="err"><i data-lucide="triangle-alert"></i><span class="g1">${esc(err.message)}</span><button type="button" class="b sm" id="retry">Coba lagi</button></div>`;
-      $('#retry').onclick=()=>fm.requestSubmit();
+      const rb=$('#retry');
+      rb.onclick=()=>{
+        if(rb.disabled)return;
+        if(!delay){fm.requestSubmit();return}
+        rb.disabled=true;
+        let left=delay;
+        rb.textContent=`Tunggu ${left} dtk`;
+        const tick=setInterval(()=>{
+          left--;
+          if(left<=0){clearInterval(tick);rb.textContent='Mengulangi...';fm.requestSubmit()}
+          else rb.textContent=`Tunggu ${left} dtk`;
+        },1000);
+      };
     }finally{clearInterval(iv);go.disabled=false;go.innerHTML='<i data-lucide="play"></i>Proses';ic()}
   };
 }
@@ -1649,7 +1677,7 @@ const BOT={
   pollEvery:4000,              // jeda cek status setelah pairing (ms)
   pollMax:45                   // berapa kali cek sebelum berhenti
 };
-const BKEY='kyy-bot-num';
+const BKEY='nx-bot-num';
 const normNum=s=>{s=String(s||'').replace(/\D/g,'');if(s.startsWith('0'))s='62'+s.slice(1);return s};
 const fsz=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(1)+' MB';
 const bmsg=j=>{const v=j&&typeof j==='object'?bfs(j,['message','msg','info','error','detail']):null;return typeof v==='string'?v:''};
@@ -1774,7 +1802,7 @@ function stiker(t){
   ic();
   const alive=()=>id===kreq;
   const PKEY='kyy-bot-pack';
-  let pack={};try{pack=JSON.parse(localStorage.getItem(PKEY)||'{}')||{}}catch{}
+  let pack={p:'KYY Tools Sticker',a:'KYY Tools'};try{pack={...pack,...(JSON.parse(localStorage.getItem(PKEY)||'{}')||{})}}catch{}
   const packParams=()=>{const o={};if(pack.p)o.pack=pack.p;if(pack.a)o.author=pack.a;return o};
   const bn=$('#bn'),pill=$('#bst'),bpo=$('#bpo'),braw=$('#braw'),btx=$('#btx'),bpv=$('#bpv'),bfl=$('#bfl'),bsd2=$('#bsd2');
 
@@ -1879,7 +1907,7 @@ function stiker(t){
   setMode(mode);
 
   /* pack & author */
-  const bpk=$('#bpk'),bau=$('#bau');bpk.value=pack.p||'';bau.value=pack.a||'';
+  const bpk=$('#bpk'),bau=$('#bau');bpk.value=pack.p||'KYY Tools Sticker';bau.value=pack.a||'KYY Tools';
   bpk.oninput=bau.oninput=()=>{pack={p:bpk.value.trim(),a:bau.value.trim()};try{localStorage.setItem(PKEY,JSON.stringify(pack))}catch{}};
 
   /* stiker teks */
@@ -2747,7 +2775,7 @@ function list(){
   ic();rev();
 }
 function home(){
-  view.innerHTML=`<section class="hero"><img class="hero-photo" src="1000171823.jpg" alt="" aria-hidden="true"><div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div><div class="hero-content"><span class="eyebrow"><i data-lucide="sparkles"></i> ALL-IN-ONE DIGITAL TOOLKIT</span><h1>Everything you need,<br><em>one place.</em></h1><p>Generator, downloader, dan tools praktis yang siap bantu aktivitas digital lo.</p><div class="hero-meta"><span><i data-lucide="grid-3x3"></i> ${T.length} tools tersedia</span><span><i data-lucide="zap"></i> Simple & fast</span></div></div><div class="hero-mark">K<span>Y</span>Y</div></section><div class="section-heading"><div><span class="eyebrow small">EXPLORE COLLECTION</span><h2>Temukan tools</h2><p>Pilih tools yang lo butuhin.</p></div><span class="count-pill">${T.length} TOOLS</span></div><div class="sb"><i data-lucide="search"></i><input id="q" placeholder="Cari tools favorit lo..." value="${esc(q)}"></div><div class="chips">${CATS.map(c=>`<button class="chip${c===cat?' on':''}" data-c="${c}">${c}</button>`).join('')}</div><div class="grid" id="gr"></div>`;
+  view.innerHTML=`<div class="sb"><i data-lucide="search"></i><input id="q" placeholder="Cari tools..." value="${esc(q)}"></div><div class="chips">${CATS.map(c=>`<button class="chip${c===cat?' on':''}" data-c="${c}">${c}</button>`).join('')}</div><div class="grid" id="gr"></div>`;
   list();
 }
 
@@ -2780,43 +2808,16 @@ document.addEventListener('click',async e=>{
   if(d.a==='cp'){try{await navigator.clipboard.writeText(d.u);toast('Disalin')}catch{prompt('Salin:',d.u)}return}
   if(d.paste){try{const s=await navigator.clipboard.readText();$('#f_'+d.paste).value=s.trim()}catch{toast('Izin clipboard ditolak')}return}
   if(d.up){
-    e.preventDefault();
-    const fi=document.createElement('input');
-    fi.type='file';
-    fi.accept=d.acc||'image/*';
-    fi.setAttribute('aria-hidden','true');
-    fi.tabIndex=-1;
-    // Keep the native file input attached to the DOM: some Android browsers/WebViews
-    // ignore click() on a detached input, so the gallery never opens.
-    fi.style.cssText='position:fixed;left:-10000px;top:0;width:1px;height:1px;opacity:0.01;';
-    document.body.appendChild(fi);
-    let cleaned=false;
-    const cleanup=()=>{if(cleaned)return;cleaned=true;fi.remove()};
-    fi.addEventListener('cancel',cleanup,{once:true});
+    const fi=document.createElement('input');fi.type='file';fi.accept=d.acc||'image/*';
     fi.onchange=async()=>{
-      const f=fi.files&&fi.files[0];
-      if(!f){cleanup();return}
-      if(d.acc&&f.type&&f.type!==d.acc){toast('Pilih file PNG');cleanup();return}
-      const old=el.innerHTML;
-      el.disabled=true;el.innerHTML=SP+' Upload...';ic();
-      try{
-        const u=await upload(f);
-        const inp=$('#f_'+d.up);
-        if(!inp)throw new Error('Kolom tujuan upload tidak ditemukan');
-        inp.value=u;inp.classList.remove('er');
-        inp.dispatchEvent(new Event('input',{bubbles:true}));
-        toast('Upload berhasil');
-      }catch(er){toast(er.message||'Upload gagal')}
-      finally{
-        el.disabled=false;el.innerHTML=old;ic();
-        cleanup();
-      }
+      const f=fi.files[0];if(!f)return;
+      if(d.acc&&f.type&&f.type!==d.acc){toast('Pilih file PNG');return}
+      const old=el.innerHTML;el.disabled=true;el.innerHTML=SP+' Upload...';ic();
+      try{const u=await upload(f);const inp=$('#f_'+d.up);inp.value=u;inp.classList.remove('er');inp.dispatchEvent(new Event('input',{bubbles:true}));toast('Upload berhasil')}
+      catch(er){toast(er.message)}
+      finally{el.disabled=false;el.innerHTML=old;ic()}
     };
-    // showPicker is supported by current Chromium browsers; click is the fallback.
-    try{
-      if(typeof fi.showPicker==='function')fi.showPicker();
-      else fi.click();
-    }catch(_){fi.click()}
+    fi.click();
   }
 });
 document.addEventListener('input',e=>{
