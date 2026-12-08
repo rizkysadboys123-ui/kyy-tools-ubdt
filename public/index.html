@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090811">
-<title>KYY TOOLS VIP</title>
+<title>KYY TOOLSV VIP</title>
 <meta name="description" content="KYY Tools — kumpulan generator, downloader, dan tools praktis dalam satu tempat.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1157,13 +1157,28 @@ async function run(t,v){
     throw e;
   }
   const ct=r.headers.get('content-type')||'';
+  const friendlyApiError=(status,detail='')=>{
+    let message=detail;
+    if(status===429)message='Terlalu banyak permintaan. Silakan tunggu sebentar sebelum mencoba lagi.';
+    else if(status>=500)message='Server sedang mengalami gangguan. Silakan coba lagi beberapa saat.';
+    else if(status===408)message='Permintaan terlalu lama diproses. Periksa koneksi lalu coba lagi.';
+    else if(status===401||status===403)message='Akses ditolak oleh server. Periksa izin atau sesi akun.';
+    else if(!message)message='Permintaan belum berhasil. Periksa isian lalu coba lagi.';
+    const err=new Error(message);
+    err.retryDelay=status===429?15:(status>=500?5:0);
+    return err;
+  };
   if(t.kind==='img'){
     if(r.ok&&ct.startsWith('image/'))return{blob:await r.blob()};
-    let m='';try{const j=await r.json();m=j.message||j.error||''}catch{}
-    throw new Error((typeof m==='string'&&m)||'Gagal membuat gambar (HTTP '+r.status+')');
+    let j={};try{j=await r.json()}catch{}
+    const detail=j.message||j.error||j.msg||'';
+    throw friendlyApiError(Number(j.http_status||j.code)||r.status,typeof detail==='string'?detail:'');
   }
-  let j;try{j=await r.json()}catch{throw new Error('Respons bukan JSON (HTTP '+r.status+')')}
-  if(!r.ok||j.status===false||j.ok===false){const e=j.message||j.error||j.msg;throw new Error(typeof e==='string'&&e?e:'Gagal (HTTP '+r.status+')')}
+  let j;try{j=await r.json()}catch{throw friendlyApiError(r.status,'Server mengirim respons yang tidak valid.')}
+  if(!r.ok||j.status===false||j.ok===false){
+    const e=j.message||j.error||j.msg||'';
+    throw friendlyApiError(Number(j.http_status||j.code)||r.status,typeof e==='string'?e:'');
+  }
   return{m:t.parse(j)};
 }
 
@@ -1240,8 +1255,21 @@ function tool(t){
       const r=await run(t,v);out.innerHTML='';
       r.src?showImg(null,t,out,r.src):r.blob?showImg(r.blob,t,out):show(r.m,out);
     }catch(err){
+      const delay=Math.max(0,Number(err.retryDelay)||0);
       out.innerHTML=`<div class="err"><i data-lucide="triangle-alert"></i><span class="g1">${esc(err.message)}</span><button type="button" class="b sm" id="retry">Coba lagi</button></div>`;
-      $('#retry').onclick=()=>fm.requestSubmit();
+      const rb=$('#retry');
+      rb.onclick=()=>{
+        if(rb.disabled)return;
+        if(!delay){fm.requestSubmit();return}
+        rb.disabled=true;
+        let left=delay;
+        rb.textContent=`Tunggu ${left} dtk`;
+        const tick=setInterval(()=>{
+          left--;
+          if(left<=0){clearInterval(tick);rb.textContent='Mengulangi...';fm.requestSubmit()}
+          else rb.textContent=`Tunggu ${left} dtk`;
+        },1000);
+      };
     }finally{clearInterval(iv);go.disabled=false;go.innerHTML='<i data-lucide="play"></i>Proses';ic()}
   };
 }
