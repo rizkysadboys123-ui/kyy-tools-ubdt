@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090811">
-<title>KYY TOOLSV VIP</title>
+<title>KYY TOOLS VIP</title>
 <meta name="description" content="KYY Tools — kumpulan generator, downloader, dan tools praktis dalam satu tempat.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -626,7 +626,7 @@ main{position:relative;z-index:2}
     <button class="ghost" id="theme" aria-label="Tema"><i data-lucide="sun"></i></button>
   </header>
   <div id="view"></div>
-  <footer class="ft">KYY Tools <span>•</span> Crafted with <b>NexaDev</b></footer>
+  <footer class="ft">KYY Tools <span>•</span> Crafted with <b>KYY Tools</b></footer>
 </main>
 <div id="toast"></div>
 <script>
@@ -899,7 +899,7 @@ const P={
     if(!u)throw new Error('Link XML tidak ada di respons.');
     return{title:'Auto Trace selesai',sub:'Project Alight Motion (.xml)',
       info:[['Cara pakai','Unduh file XML, lalu impor ke Alight Motion']],
-      dl:[{t:'file',l:'File XML Alight Motion',u,n:'NexaDev-AutoTrace-'+Date.now().toString(36)+'.xml'}]};
+      dl:[{t:'file',l:'File XML Alight Motion',u,n:'KYY-Tools-AutoTrace-'+Date.now().toString(36)+'.xml'}]};
   },
 apple:j=>{const d=j.data||{},a=d.audio||{};return{title:d.title,sub:d.album,thumb:d.thumbnail,info:[['Album',d.album],['Rilis',d.published],['Sumber',d.source]],dl:[{t:'audio',l:'Preview',u:d.preview,n:'preview.m4a'},{t:'audio',l:'Full MP3 '+(a.size||''),u:a.url,n:a.filename}]}},
 
@@ -1104,17 +1104,17 @@ gen:j=>{
 /* ===== daftar tools ===== */
 const IMG='img',LK='link';
 const T=[
-{id:'fakeffduo',c:'Generator',n:'Fake FF Duo',i:'users',p:'/fakeffduo',kind:'img',f:[{k:'nickname1',l:'Nickname 1',ph:'nexa'},{k:'nickname2',l:'Nickname 2',ph:'nexaa'}]},
-{id:'fakeff',c:'Generator',n:'Fake FF Solo',i:'user',p:'/fakeff',kind:'img',f:[{k:'usn',l:'Username',ph:'NexaDev'}]},
+{id:'fakeffduo',c:'Generator',n:'Fake FF Duo',i:'users',p:'/fakeffduo',kind:'img',f:[{k:'nickname1',l:'Nickname 1',ph:'KYY Tools'},{k:'nickname2',l:'Nickname 2',ph:'kyy'}]},
+{id:'fakeff',c:'Generator',n:'Fake FF Solo',i:'user',p:'/fakeff',kind:'img',f:[{k:'usn',l:'Username',ph:'KYY Tools'}]},
 {id:'wmp1',c:'Generator',n:'WMP 1',i:'message-square-text',p:'/wmp1',kind:'img',f:[{k:'text',l:'Teks (pisah dengan |)',ph:'ngapain cemburu|kan|cuman sebatas|teman'}]},
 {id:'wmp2',c:'Generator',n:'WMP 2',i:'message-square-quote',p:'/wmp2',kind:'img',f:[{k:'text',l:'Teks (pisah dengan |)',ph:'ngapain cemburu|kan|cuman sebatas|teman'}]},
-{id:'nokia',c:'Generator',n:'Nokia',i:'smartphone',p:'/nokia',kind:'img',f:[{k:'text',l:'Teks',ph:'kata-kata hari ini'},{k:'from',l:'Dari',ph:'nexa'},{k:'date',l:'Tanggal',d:today},{k:'time',l:'Jam',d:()=>hm(':')},{k:'title',l:'Judul',ph:'nexa'}]},
+{id:'nokia',c:'Generator',n:'Nokia',i:'smartphone',p:'/nokia',kind:'img',f:[{k:'text',l:'Teks',ph:'kata-kata hari ini'},{k:'from',l:'Dari',ph:'KYY Tools'},{k:'date',l:'Tanggal',d:today},{k:'time',l:'Jam',d:()=>hm(':')},{k:'title',l:'Judul',ph:'KYY Tools'}]},
 {id:'iqc',c:'Generator',n:'IQC',i:'message-circle',p:'/api/canvas/iqc',kind:'img',f:[{k:'text',l:'Teks',ph:'Tess wok'}]},
 {id:'iqcdark',c:'Generator',n:'IQC Dark',i:'moon',p:'/iqc-dark',kind:'img',f:[{k:'text',l:'Teks',ph:'aku lucu gak?'},{k:'time',l:'Jam',d:()=>hm('.')},{k:'url',l:'Foto profil',t:IMG}]},
-{id:'ttqc',c:'Generator',n:'TTQC',i:'music-2',p:'/ttqc',kind:'img',f:[{k:'url',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'NexaDev'},{k:'text',l:'Teks',ph:'halo gua nexa'}]},
+{id:'ttqc',c:'Generator',n:'TTQC',i:'music-2',p:'/ttqc',kind:'img',f:[{k:'url',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'KYY Tools'},{k:'text',l:'Teks',ph:'halo gua KYY'}]},
 {id:'qcwa',c:'Generator',n:'QC WhatsApp',i:'message-square',p:'/qcwa',kind:'img',f:[{k:'usn',l:'Username',ph:'raja iblis'},{k:'phone',l:'Nomor',ph:'6287876034799'},{k:'pp',l:'Foto profil',t:IMG},{k:'text',l:'Teks',ph:'btw ini my bini gw'},{k:'mode',l:'Mode',t:'sel',o:['light','dark']},{k:'tag',l:'Tag',ph:'ara-ara'},{k:'img',l:'Gambar',t:IMG,opt:1}]},
-{id:'igstory',c:'Generator',n:'Instagram Story',i:'camera',p:'/igstory-img',kind:'img',f:[{k:'photo',l:'Foto story',t:IMG},{k:'avatar',l:'Avatar',t:IMG},{k:'usn',l:'Username',ph:'nexadev'},{k:'name',l:'Nama',ph:'Nexa'}]},
-{id:'fakecall',c:'Generator',n:'Fake Call',i:'phone-call',p:'/fakecall',kind:'img',f:[{k:'ppurl',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'NexaDev'},{k:'duration',l:'Durasi',ph:'19.45'}]},
+{id:'igstory',c:'Generator',n:'Instagram Story',i:'camera',p:'/igstory-img',kind:'img',f:[{k:'photo',l:'Foto story',t:IMG},{k:'avatar',l:'Avatar',t:IMG},{k:'usn',l:'Username',ph:'kyytools'},{k:'name',l:'Nama',ph:'KYY Tools'}]},
+{id:'fakecall',c:'Generator',n:'Fake Call',i:'phone-call',p:'/fakecall',kind:'img',f:[{k:'ppurl',l:'Foto profil',t:IMG},{k:'name',l:'Nama',ph:'KYY Tools'},{k:'duration',l:'Durasi',ph:'19.45'}]},
 {id:'toqr',c:'Generator',n:'To QR',i:'qr-code',p:'/tools/toqr',kind:'img',f:[{k:'url',l:'URL (bisa upload gambar)',t:IMG,ph:'https://...'}]},
 {id:'tiktok',c:'Downloader',n:'TikTok',i:'video',p:'/api/snaptik/',kind:'json',parse:P.tt,f:[{k:'url',l:'Link TikTok',t:LK,ph:'https://vt.tiktok.com/...'}]},
 {id:'instagram',c:'Downloader',n:'Instagram',i:'camera',p:'/api/sanapsave',kind:'json',parse:P.ig,f:[{k:'url',l:'Link Instagram',t:LK,ph:'https://www.instagram.com/p/...'}]},
@@ -1736,12 +1736,12 @@ function stiker(t){
     <div class="stp"><em>3</em><span id="bttl">Kirim stiker</span></div>
     <div class="seg seg3" id="bmode"><button type="button" data-m="teks"><i data-lucide="type"></i>Teks</button><button type="button" data-m="file"><i data-lucide="image"></i>Media</button><button type="button" data-m="ch"><i data-lucide="megaphone"></i>Saluran</button></div>
     <details class="dt" id="bpd" style="margin:0 0 14px"><summary>Nama pack &amp; author (opsional)</summary>
-      <div class="row" style="margin-top:8px"><input id="bpk" maxlength="64" placeholder="Nexa Sticker" autocomplete="off"><input id="bau" maxlength="64" placeholder="nexadev" autocomplete="off"></div></details>
+      <div class="row" style="margin-top:8px"><input id="bpk" maxlength="64" placeholder="KYY Tools Sticker" autocomplete="off"><input id="bau" maxlength="64" placeholder="KYY Tools" autocomplete="off"></div></details>
     <div id="bmt">
       <div class="brat"><span id="bpv"></span></div>
       <div class="drk" id="bdk" hidden><div><i data-lucide="x"></i><span id="bd1"></span></div><div><i data-lucide="check"></i><span id="bd2"></span></div></div>
       ${typeSel}
-      <div class="fl" id="bone"><label for="btx">Teks <span class="cnt" id="bcn">0/${BOT.maxText}</span></label><textarea id="btx" maxlength="${BOT.maxText}" placeholder="halo nexa"></textarea></div>
+      <div class="fl" id="bone"><label for="btx">Teks <span class="cnt" id="bcn">0/${BOT.maxText}</span></label><textarea id="btx" maxlength="${BOT.maxText}" placeholder="halo kyy"></textarea></div>
       <div id="btwo" hidden>
         <div class="fl"><label for="bt1">Teks atas (ditolak)</label><input id="bt1" maxlength="${BOT.maxText}" placeholder="beli stiker" autocomplete="off"></div>
         <div class="fl"><label for="bt2">Teks bawah (disukai)</label><input id="bt2" maxlength="${BOT.maxText}" placeholder="bikin sendiri" autocomplete="off"></div>
@@ -1773,8 +1773,8 @@ function stiker(t){
   </section>`;
   ic();
   const alive=()=>id===kreq;
-  const PKEY='nx-bot-pack';
-  let pack={};try{pack=JSON.parse(localStorage.getItem(PKEY)||'{}')||{}}catch{}
+  const PKEY='kyy-bot-pack';
+  let pack={p:'KYY Tools Sticker',a:'KYY Tools'};try{pack={...pack,...(JSON.parse(localStorage.getItem(PKEY)||'{}')||{})}}catch{}
   const packParams=()=>{const o={};if(pack.p)o.pack=pack.p;if(pack.a)o.author=pack.a;return o};
   const bn=$('#bn'),pill=$('#bst'),bpo=$('#bpo'),braw=$('#braw'),btx=$('#btx'),bpv=$('#bpv'),bfl=$('#bfl'),bsd2=$('#bsd2');
 
@@ -1879,7 +1879,7 @@ function stiker(t){
   setMode(mode);
 
   /* pack & author */
-  const bpk=$('#bpk'),bau=$('#bau');bpk.value=pack.p||'';bau.value=pack.a||'';
+  const bpk=$('#bpk'),bau=$('#bau');bpk.value=pack.p||'KYY Tools Sticker';bau.value=pack.a||'KYY Tools';
   bpk.oninput=bau.oninput=()=>{pack={p:bpk.value.trim(),a:bau.value.trim()};try{localStorage.setItem(PKEY,JSON.stringify(pack))}catch{}};
 
   /* stiker teks */
@@ -2228,7 +2228,7 @@ function stiker(t){
         if(!cur||(x.tr===1&&x.key&&cur.b.length)||x.ms-cur.t>30000){cur={t:x.ms,b:[]};clusters.push(cur)}
         cur.b.push(block(x.tr,x.ms-cur.t,x.key,x.data));
       });
-      const seg=[el(0x1549A966,[el(0x2AD7B1,1000000),el(0x4D80,'NexaTools'),el(0x5741,'NexaTools'),el(0x4489,f64(dur))]),el(0x1654AE6B,tracks),...clusters.map(c=>el(0x1F43B675,[el(0xE7,c.t),...c.b]))];
+      const seg=[el(0x1549A966,[el(0x2AD7B1,1000000),el(0x4D80,'KYYTools'),el(0x5741,'KYYTools'),el(0x4489,f64(dur))]),el(0x1654AE6B,tracks),...clusters.map(c=>el(0x1F43B675,[el(0xE7,c.t),...c.b]))];
       const head=el(0x1A45DFA3,[el(0x4286,1),el(0x42F7,1),el(0x42F2,4),el(0x42F3,8),el(0x4282,'webm'),el(0x4287,2),el(0x4285,2)]);
       return new Blob([head,el(0x18538067,seg)],{type:'video/webm'});
     };
