@@ -371,41 +371,15 @@ a.li:hover{border-color:var(--fg)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
-/* ===== tambahan: anime, info & hiburan ===== */
-.ply{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--ln);margin:12px 0 4px}
-.ply iframe,.ply video{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000}
-.epg{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;margin:0 0 14px}
-.epg a{display:flex;align-items:center;justify-content:center;padding:9px 6px;border:1px solid var(--ln);border-radius:10px;background:var(--in);text-decoration:none;font-weight:600;font-size:12.5px;text-align:center;line-height:1.3;word-break:break-word;transition:border-color .2s,background .2s,color .2s}
-.epg a:hover{border-color:var(--fg)}
-.epg a.on{background:var(--dk);color:var(--dkf);border-color:var(--dk)}
-.adh{display:flex;gap:14px;margin:16px 0 14px;align-items:flex-start}
-.adh img{width:112px;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:1px solid var(--ln);flex:none;background:var(--in)}
-.adh h3{font-size:16px;line-height:1.3;margin-bottom:4px;word-break:break-word}
-.gnr{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.gnr span{padding:3px 9px;border:1px solid var(--ln);border-radius:999px;font-size:11.5px;color:var(--mut)}
-.sec2{font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--ac);margin:18px 0 10px}
-a.nw{text-decoration:none;align-items:center;transition:border-color .2s}
-a.nw:hover{border-color:var(--fg)}
-.nw img{width:88px;height:62px;object-fit:cover;border-radius:8px;flex:none;border:1px solid var(--ln);background:var(--cd)}
-.nw b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:600;line-height:1.4}
-.nw p{font-size:11.5px;margin-top:3px}
-.lhc{border:1px solid var(--ln);border-radius:12px;background:var(--in);padding:12px;margin-bottom:12px;animation:up .4s both;animation-delay:calc(var(--i,0)*40ms)}
-.lhu{display:flex;align-items:center;gap:9px}
-.lhu img{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--ln)}
-.lhu b{display:block;line-height:1.35;word-break:break-word}
-.lhm{width:100%;max-height:70vh;object-fit:contain;border-radius:8px;background:#000;display:block;margin:10px 0 0}
-.gq{display:flex;align-items:center;gap:16px;padding:16px;border:1px solid var(--ln);border-radius:12px;background:var(--in);margin:16px 0 12px;animation:up .4s both}
-.gq .mg{font:700 34px/1 "JetBrains Mono",monospace;color:var(--ac);text-align:center;flex:none}
-.gq .mg small{display:block;font:600 10.5px/1.2 "Instrument Sans",system-ui,sans-serif;color:var(--mut);letter-spacing:.4px;text-transform:uppercase;margin-top:6px}
-.gq b{display:block;line-height:1.4}
-.gmap{width:100%;border-radius:12px;border:1px solid var(--ln);display:block;margin-bottom:12px;background:var(--in)}
-.sfa audio{width:100%;margin-top:8px;border-radius:8px}
-.sfa:empty{display:none}
-@media(max-width:420px){.adh img{width:92px}.gq .mg{font-size:28px}.nw img{width:72px;height:54px}}
 </style>
 <style>
-:root{color-scheme:dark;--bg:#090811;--cd:#12101d;--in:#0e0c17;--fg:#f4f0ff;--mut:#a29bb8;--ln:#29243b;--ac:#a78bfa;--er:#ff718c;--ok:#8ee6b1;--dk:#a78bfa;--dkf:#100c1c}
-:root.d{color-scheme:light;--bg:#f5f2fc;--cd:#fff;--in:#faf8ff;--fg:#211a35;--mut:#756d88;--ln:#e4dff0;--ac:#7650d8;--er:#c9405d;--ok:#267b52;--dk:#211a35;--dkf:#fff}
+:root{color-scheme:dark;--bg:#07111f;--cd:#0d1b2d;--in:#091626;--fg:#eaf3ff;--mut:#91a7c2;--ln:#1d3552;--ac:#3b9cff;--er:#ff718c;--ok:#62ddb0;--dk:#1677d2;--dkf:#f4f9ff}
+:root.d{color-scheme:light;--bg:#edf4fc;--cd:#ffffff;--in:#f7faff;--fg:#10243d;--mut:#60758f;--ln:#d5e2f1;--ac:#176fc1;--er:#c9405d;--ok:#21845f;--dk:#123e68;--dkf:#ffffff}
+
+body{background:radial-gradient(ellipse at 50% -18%,rgba(30,116,202,.18),transparent 58%),var(--bg)}
+.pn,.tl{box-shadow:0 8px 26px rgba(0,0,0,.12)}
+:root.d .pn,:root.d .tl{box-shadow:0 5px 18px rgba(20,57,96,.06)}
+.b.k,.b.p{box-shadow:0 5px 16px rgba(22,119,210,.2)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font:13.5px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 16px 56px;min-height:100vh;-webkit-font-smoothing:antialiased}
@@ -1175,355 +1149,6 @@ const T=[
 const CATS=['Semua','Generator','Downloader','Stalker','Islami','Bot','Komik','AI','Tools'];
 let cat='Semua',q='';
 
-/* ===== tambahan: Anime, Info & Hiburan ===== */
-Object.assign(ICN,{
-'tv':'<rect x="3" y="6.5" width="18" height="13" rx="2.5"/><path d="m8 2.5 4 4 4-4"/>',
-'activity':'<path d="M3 12h4l3-8 4 16 3-8h4"/>',
-'newspaper':'<path d="M4 5h13v14a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 19z"/><path d="M17 9h3v10a1.5 1.5 0 0 1-3 0"/><path d="M7.5 8.5h6M7.5 12h6M7.5 15.5h4"/>',
-'flame':'<path d="M12 21c-4 0-6.5-2.7-6.5-6.2 0-3.6 2.8-5.6 4-8.8 1.8 1.4 2.5 3.2 2.5 5 1-.6 1.7-1.7 2-3 1.6 1.6 2.5 4 2.5 6.6 0 3.6-2.5 6.4-4.5 6.4z"/>',
-'smile':'<circle cx="12" cy="12" r="9"/><path d="M8.5 14a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/>',
-'volume-2':'<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/>',
-'shuffle':'<path d="M3 7h3.5c4 0 5 10 9 10H21"/><path d="M3 17h3.5c1.6 0 2.7-1.6 3.6-3.5"/><path d="M14 10.5c.9-1.9 2-3.5 3.6-3.5H21"/><path d="m18 4 3 3-3 3"/><path d="m18 14 3 3-3 3"/>',
-'list':'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'
-});
-const okU=u=>{const s=String(u||'').trim();return /^https?:\/\//i.test(s)?s:''};
-const errBox=m=>`<div class="err"><i data-lucide="triangle-alert"></i><span class="g1">${esc(m)}</span><button type="button" class="b sm" id="xrt">Coba lagi</button></div>`;
-const upath=u=>{try{return new URL(u).pathname.replace(/\/+$/,'')}catch{return String(u||'')}};
-const clnS=s=>String(s||'').replace(/\s*-\s*Sound Button\s*$/i,'').trim()||'Sound';
-
-/* --- berita (Detik News, Detik Search, FF News) --- */
-const nwRow=(x,i)=>`<a class="li nw" style="--i:${Math.min(i,12)}" href="${esc(x.u)}" target="_blank" rel="noopener">${x.img?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.img)}" alt="" onerror="this.remove()">`:'<i data-lucide="newspaper"></i>'}<div class="g1"><b>${esc(x.t)}</b>${x.m?`<p>${esc(x.m)}</p>`:''}${x.d?`<p>${esc(x.d)}</p>`:''}</div></a>`;
-const arrOf=j=>Array.isArray(j)?j:Array.isArray(j.data)?j.data:Array.isArray(j.result)?j.result:Array.isArray(j.articles)?j.articles:(j.data&&Array.isArray(j.data.data))?j.data.data:[];
-const slugTitle=u=>{try{const p=new URL(u).pathname.split('/').filter(Boolean).pop()||'';const s=decodeURIComponent(p).replace(/^d-\d+$/,'').replace(/[-_]+/g,' ').trim();return s?s.charAt(0).toUpperCase()+s.slice(1):''}catch{return ''}};
-const NWMAP={
-  detik:x=>{
-    const u=okU(x.url||x.link),sec=/^detik\w*$/i.test(String(x.title||'').trim());
-    const t=sec?(slugTitle(u)||x.title):(x.title||slugTitle(u));
-    return{t,u,img:okU(x.image||x.thumbnail),m:[sec?x.title:null,x.category,x.time].filter(Boolean).join(' · '),d:x.description};
-  },
-  ff:x=>({t:x.alt||x.title,u:okU(x.url||x.link),img:okU(x.thumbnail||x.image),m:[x.category,x.date].filter(Boolean).join(' · '),d:x.description})
-};
-const newsR=f=>(j,out)=>{
-  const a=arrOf(j).filter(x=>x&&typeof x==='object').map(f).filter(x=>x.t&&x.u);
-  out.innerHTML=a.length?`<p class="hint" style="margin:14px 0 10px">${a.length} berita</p>`+a.map(nwRow).join(''):'<div class="err">Tidak ada berita.</div>';
-  return a.length;
-};
-
-/* --- info gempa --- */
-const gempaR=(j,out)=>{
-  let e=j.earthquake||j.gempa||j.data||j.result||{};
-  if(Array.isArray(e))e=e[0]||{};
-  if(!e||typeof e!=='object'||!Object.keys(e).length){out.innerHTML='<div class="err">Data gempa tidak tersedia.</div>';return 0}
-  const c=e.coordinates||{},mag=e.magnitude??e.Magnitude??e.mag;
-  const map=okU(e.map_url)||(c.latitude!=null&&c.longitude!=null?'https://www.google.com/maps/search/?api=1&query='+c.latitude+','+c.longitude:'');
-  const sm=okU(e.shakemap_url||e.shakemap);
-  let lok='';if(e.datetime){const d=new Date(e.datetime);if(!isNaN(d))lok=d.toLocaleString('id-ID',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}
-  const rows=[
-    ['Kedalaman',e.depth],
-    ['Koordinat',[c.latitude_string,c.longitude_string].filter(Boolean).join(' · ')||(c.latitude!=null?c.latitude+', '+c.longitude:null)],
-    ['Potensi',e.potential],['Dirasakan (MMI)',e.felt],['Waktu di perangkatmu',lok]
-  ].filter(x=>x[1]!=null&&x[1]!=='');
-  out.innerHTML=`<div class="gq"><div class="mg">${esc(mag??'-')}<small>Magnitudo</small></div><div class="g1"><b>${esc(e.location||e.wilayah||j.title||'Gempa bumi')}</b><p>${esc([e.date,e.time].filter(Boolean).join(' · '))}</p></div></div>`
-    +(rows.length?`<table class="info">${rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>`:'')
-    +(sm?`<img class="gmap" loading="lazy" referrerpolicy="no-referrer" src="${esc(sm)}" alt="Shakemap" onerror="this.remove()">`:'')
-    +`<div class="row" style="flex-wrap:wrap">${map?`<a class="b sm" href="${esc(map)}" target="_blank" rel="noopener"><i data-lucide="map-pin"></i>Lihat di peta</a>`:''}${sm?`<button type="button" class="b sm" data-a="dl" data-u="${esc(sm)}" data-n="shakemap-${esc(String(e.date||Date.now()).replace(/\s+/g,'-'))}.jpg"><i data-lucide="download"></i>Unduh shakemap</button>`:''}</div>`;
-  return 1;
-};
-
-/* --- sound effect --- */
-const SFXC={};
-async function sfxMp3(u){
-  if(SFXC[u])return SFXC[u];
-  const j=await kget('/api/soundeffect/detail?url='+encodeURIComponent(u));
-  const d=j.data||j.result||{},m=okU(d.mp3||d.audio||d.url&&/\.(mp3|ogg|wav|m4a)(\?|$)/i.test(d.url)&&d.url||j.mp3);
-  if(!m)throw new Error('File MP3 tidak ditemukan.');
-  return SFXC[u]=m;
-}
-const sfxR=(j,out)=>{
-  const seen=new Set();
-  const a=arrOf(j).filter(x=>x&&okU(x.url)&&!seen.has(x.url)&&seen.add(x.url));
-  out.innerHTML=a.length?`<p class="hint" style="margin-bottom:10px">${a.length} sound effect</p>`+a.map((x,i)=>`<div class="li" style="--i:${Math.min(i,12)}"><i data-lucide="volume-2"></i><div class="g1"><b>${esc(clnS(x.title))}</b><div class="sfa"></div></div><button type="button" class="b k sm" data-sfx="${esc(x.url)}" data-n="${esc(clnS(x.title))}"><i data-lucide="play"></i>Putar</button></div>`).join(''):'<div class="err">Tidak ada sound effect.</div>';
-  return a.length;
-};
-document.addEventListener('click',async e=>{
-  const el=e.target.closest('[data-sfx]');if(!el||el.disabled)return;
-  const row=el.closest('.li'),box=row&&$('.sfa',row);if(!box)return;
-  const au=$('audio',box);
-  if(au){if(au.paused)au.play().catch(()=>{});else au.pause();return}
-  el.disabled=true;el.innerHTML=SP+' Memuat';ic();
-  try{
-    const mp3=await sfxMp3(el.dataset.sfx);
-    if(!box.isConnected)return;
-    box.innerHTML=`<audio controls preload="auto" src="${esc(mp3)}"></audio><div class="row" style="margin-top:8px"><button type="button" class="b sm" data-a="dl" data-u="${esc(mp3)}" data-n="${esc(safeName(el.dataset.n)+'.mp3')}"><i data-lucide="download"></i>Unduh MP3</button></div>`;
-    $('audio',box).play().catch(()=>{});
-  }catch(er){toast(er.message)}
-  finally{el.disabled=false;el.innerHTML='<i data-lucide="play"></i>Putar';ic()}
-});
-document.addEventListener('play',e=>{
-  const a=e.target;if(!a||!a.closest||!a.closest('.sfa'))return;
-  $$('.sfa audio').forEach(x=>{if(x!==a)x.pause()});
-},true);
-
-/* --- lahelu --- */
-const lhCard=(x,i)=>{
-  const ct=Array.isArray(x.content)?x.content:[];
-  const m=okU(x.media)||okU((ct.find(c=>c&&/\.(mp4|webm|mov)(\?|$)/i.test(c.value||''))||{}).value)||okU((ct[0]||{}).value);
-  const vid=/\.(mp4|webm|mov|m3u8)(\?|$)/i.test(m);
-  const th=okU(x.mediaThumbnail),ui=x.userInfo||{},user=x.userUsername||ui.username,av=okU(x.userAvatar);
-  const tags=(Array.isArray(x.hashtags)?x.hashtags:[]).filter(Boolean).slice(0,6),pid=x.postId||x.postID||'';
-  return `<div class="lhc" style="--i:${Math.min(i,8)}"><div class="lhu">${av?`<img src="${esc(av)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.remove()">`:''}<div class="g1"><b>${esc(x.title||'Tanpa judul')}</b><p class="hint">${user?'@'+esc(user):''}${x.createTime?(user?' · ':'')+esc(fdate(x.createTime)):''}</p></div></div>`
-    +(m?(vid?`<video class="lhm" controls playsinline preload="none"${th?` poster="${esc(th)}"`:''} src="${esc(m)}"></video>`:`<img class="lhm" loading="lazy" referrerpolicy="no-referrer" src="${esc(m)}" alt="" onerror="this.remove()">`):'')
-    +(tags.length?`<div class="gnr">${tags.map(h=>`<span>#${esc(h)}</span>`).join('')}</div>`:'')
-    +`<div class="row" style="margin-top:10px"><span class="hint g1">▲ ${esc(cfmt(x.totalUpvotes||0))} · ${esc(cfmt(x.totalComments||0))} komentar</span>${m?`<button type="button" class="b sm" data-a="dl" data-u="${esc(m)}" data-n="lahelu-${esc(pid||Date.now())}.${vid?'mp4':fext(m,'jpg')}"><i data-lucide="download"></i>Unduh</button>`:''}${pid?`<a class="b sm" href="https://lahelu.com/post/${encodeURIComponent(pid)}" target="_blank" rel="noopener" aria-label="Buka di Lahelu"><i data-lucide="external-link"></i></a>`:''}</div></div>`;
-};
-
-/* --- form cari dipakai bareng --- */
-function sform(t,qv){
-  view.innerHTML=`<section class="pn">${head(t)}<form id="xf" class="row" style="margin:14px 0"><input id="xq" placeholder="${esc(t.ph||'Kata kunci...')}" value="${esc(qv)}" autocomplete="off" enterkeyhint="search"><button class="b k" aria-label="Cari"><i data-lucide="search"></i></button></form><div id="out"></div></section>`;
-  ic();
-  $('#xf').onsubmit=e=>{
-    e.preventDefault();const v=$('#xq').value.trim();
-    if(!v){$('#xq').classList.add('er');toast('Isi kata kunci dulu');return}
-    const h='#/'+t.id+'/'+encodeURIComponent(v);
-    if(location.hash===h)route();else location.hash=h;
-  };
-  const out=$('#out');
-  if(!qv)out.innerHTML=`<p class="hint">${esc(t.hint||'Ketik kata kunci lalu cari.')}</p>`;
-  return out;
-}
-async function srch(t){
-  const id=kreq,qv=ARGS[0]||'',pg=Math.max(1,parseInt(ARGS[1])||1);
-  const out=sform(t,qv);if(!qv)return;
-  out.innerHTML='<div class="sk"></div>';
-  try{
-    const j=await kget(t.p+'?'+t.qk+'='+encodeURIComponent(qv)+(pg>1?'&page='+pg:''));
-    if(id!==kreq)return;
-    const n=t.render(j,out);
-    const base='#/'+t.id+'/'+encodeURIComponent(qv)+'/';
-    if(n||pg>1)out.insertAdjacentHTML('beforeend',`<div class="row pgr">${pg>1?`<a class="b sm" href="${base}${pg-1}"><i data-lucide="arrow-left"></i>Sebelumnya</a>`:'<span></span>'}<span>Hal. ${pg}</span>${n?`<a class="b sm" href="${base}${pg+1}">Berikutnya<i data-lucide="arrow-right"></i></a>`:'<span></span>'}</div>`);
-    ic();
-  }catch(e){if(id===kreq){out.innerHTML=errBox(e.message);$('#xrt').onclick=route;ic()}}
-}
-async function lahelu(t){
-  const id=kreq,qv=ARGS[0]||'';
-  const out=sform(t,qv);if(!qv)return;
-  const seen=new Set();let cur=0,total=0;
-  out.innerHTML='<div class="sk"></div>';
-  const load=async first=>{
-    const mb=$('#lhm');if(mb){mb.disabled=true;mb.innerHTML=SP+' Memuat...';ic()}
-    try{
-      const j=await kget(t.p+'?query='+encodeURIComponent(qv)+(cur?'&page='+cur:''));
-      if(id!==kreq)return;
-      const d=j.data&&typeof j.data==='object'?j.data:{};
-      const src=Array.isArray(d.postInfos)?d.postInfos:Array.isArray(d.posts)?d.posts:arrOf(j);
-      const a=src.filter(x=>{if(!x||typeof x!=='object')return false;const k=x.postId||x.postID||x.media||x.title;if(seen.has(k))return false;seen.add(k);return true});
-      if(first){
-        if(!a.length){out.innerHTML='<div class="err">Tidak ada postingan untuk “'+esc(qv)+'”. Coba kata kunci lain.</div>';return}
-        out.innerHTML=`<p class="hint" style="margin-bottom:10px" id="lhn"></p><div id="lhl"></div><div id="lhf"></div>`;
-      }
-      total+=a.length;
-      $('#lhn').innerHTML=`${total} postingan untuk “<b>${esc(qv)}</b>”`;
-      $('#lhl').insertAdjacentHTML('beforeend',a.map(lhCard).join(''));
-      const more=d.hasMore!==false&&a.length>0;
-      cur=Math.max(parseInt(d.nextPage??d.nextCursor)||0,cur+1);
-      $('#lhf').innerHTML=more?`<button type="button" class="b p" id="lhm"><i data-lucide="refresh-cw"></i>Muat lagi</button>`:`<p class="hint" style="text-align:center;margin-top:6px">${first?'':'Tidak ada postingan baru.'}</p>`;
-      const nb=$('#lhm');if(nb)nb.onclick=()=>load(false);
-      ic();
-    }catch(e){
-      if(id!==kreq)return;
-      if(first){out.innerHTML=errBox(e.message);$('#xrt').onclick=route}
-      else{toast(e.message);const nb=$('#lhm');if(nb){nb.disabled=false;nb.innerHTML='<i data-lucide="refresh-cw"></i>Muat lagi'}}
-      ic();
-    }
-  };
-  load(true);
-}
-
-/* --- halaman yang langsung memuat data (Info Gempa, Detik News, FF News) --- */
-async function xauto(t){
-  const id=kreq;
-  view.innerHTML=`<section class="pn">${head(t)}<div class="row" style="margin-top:14px"><button type="button" class="b sm" id="xr"><i data-lucide="refresh-cw"></i>Muat ulang</button><span class="hint g1" id="xs"></span></div><div id="out"><div class="sk"></div></div></section>`;
-  ic();
-  const out=$('#out'),btn=$('#xr');
-  const load=async()=>{
-    btn.disabled=true;out.innerHTML='<div class="sk"></div>';
-    try{
-      const j=await kget(t.p);
-      if(id!==kreq)return;
-      t.render(j,out);
-      $('#xs').textContent='Diperbarui '+hm(':');
-    }catch(e){if(id!==kreq)return;out.innerHTML=errBox(e.message);$('#xrt').onclick=load}
-    finally{if(id===kreq){btn.disabled=false;ic()}}
-  };
-  btn.onclick=load;load();
-}
-
-/* --- random gambar (Random Pap, Random Anime) --- */
-async function rnd(t){
-  const id=kreq;
-  view.innerHTML=`<section class="pn">${head(t)}<button type="button" class="b p" id="rgo" style="margin-top:14px"><i data-lucide="shuffle"></i>Acak lagi</button><div id="out"><div class="sk"></div></div></section>`;
-  ic();
-  const out=$('#out'),go=$('#rgo');
-  const load=async()=>{
-    go.disabled=true;go.innerHTML=SP+' Memuat...';out.innerHTML='<div class="sk"></div>';ic();
-    const url=API+t.p+'?_='+Date.now();
-    try{
-      let r;
-      try{r=await smart(url,{cache:'no-store'})}
-      catch(e){if(e.net&&!e.timeout){if(id===kreq)showImg(null,t,out,url);return}throw e}
-      if(id!==kreq)return;
-      const ct=(r.headers.get('content-type')||'').toLowerCase();
-      if(r.ok&&!/json|text\//.test(ct)){
-        const b=await r.blob();if(id!==kreq)return;
-        if(!b.size)throw new Error('Gambar kosong dari server.');
-        showImg(b.type.startsWith('image/')?b:new Blob([b],{type:'image/jpeg'}),t,out);return;
-      }
-      let m='';
-      try{const j=await r.json();m=j.message||j.error||'';const d=j.data||j.result||{};const u=okU(j.url||j.image||(typeof d==='string'?d:d.url||d.image));if(u){if(id===kreq)showImg(null,t,out,u);return}}catch{}
-      throw new Error((typeof m==='string'&&m)||'Gagal memuat gambar (HTTP '+r.status+')');
-    }catch(e){if(id===kreq){out.innerHTML=errBox(e.message);$('#xrt').onclick=load}}
-    finally{if(id===kreq){go.disabled=false;go.innerHTML='<i data-lucide="shuffle"></i>Acak lagi';ic()}}
-  };
-  go.onclick=load;load();
-}
-
-/* --- anime (animasu) --- */
-const AN_TABS=[['ongoing','Ongoing'],['completed','Tamat'],['popular','Populer'],['jadwal','Jadwal'],['cari','Cari']];
-const ADET={};let aBack='#/anime/ongoing/1';
-const aCard=(x,i)=>{
-  const lk=okU(x&&(x.link||x.url));if(!lk)return '';
-  const cv=okU(x.image||x.thumbnail||x.poster),tp=String(x.type||'').trim(),ep=String(x.latestEpisode||x.episode||x.status||'').trim();
-  return `<a class="kc" href="#/anime/detail/${encodeURIComponent(lk)}" style="--i:${Math.min(i,14)}"><div class="kcv">${cv?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(cv)}" alt="" onerror="this.remove()">`:'<div class="kph"><i data-lucide="tv"></i></div>'}${tp?`<span class="kb">${esc(tp)}</span>`:x.rating?`<span class="kb">★ ${esc(x.rating)}</span>`:''}</div><b>${esc(x.title||'Tanpa judul')}</b>${ep?`<span>${esc(ep)}</span>`:''}</a>`;
-};
-async function aGetDet(u){
-  if(ADET[u])return ADET[u];
-  const j=await kget('/animasu?details='+encodeURIComponent(u));
-  const d=j.data&&typeof j.data==='object'?j.data:(j.result||{});
-  return ADET[u]=d;
-}
-const epU=x=>okU(x&&(x.episodeUrl||x.url||x.link));
-const epNum=x=>{const m=String((x&&(x.title||x.episode))||'').match(/(?:episode|eps?)\s*\.?\s*(\d+(?:\.\d+)?)/i);return m?parseFloat(m[1]):NaN};
-const epLbl=x=>{const n=epNum(x);return isNaN(n)?String(x.title||('Episode '+(x.episode||''))).replace(/^nonton\s+/i,'').slice(0,40):'Ep '+n};
-const epsOf=d=>(Array.isArray(d&&d.episodes)?d.episodes:Array.isArray(d&&d.episodeList)?d.episodeList:[]).filter(epU);
-const epAsc=eps=>{const a=eps.slice();if(a.length&&a.every(x=>!isNaN(epNum(x))))a.sort((p,q)=>epNum(p)-epNum(q));else a.reverse();return a};
-async function anime(t){
-  const id=kreq,[m0,a1,a2]=ARGS,mode=m0||'ongoing';
-  if(mode==='detail')return adetail(a1||'',id);
-  if(mode==='nonton')return anonton(a1||'',a2||'',id);
-  const m=AN_TABS.some(x=>x[0]===mode)?mode:'ongoing';
-  const pg=Math.max(1,parseInt(a1)||1);
-  aBack=location.hash||'#/anime/ongoing/1';
-  view.innerHTML=`<section class="pn">${head(t)}<div class="chips" style="padding-top:4px">${AN_TABS.map(([k,l])=>`<a class="chip${k===m?' on':''}" href="#/anime/${k}${k==='cari'||k==='jadwal'?'':'/1'}">${l}</a>`).join('')}</div>${m==='cari'?`<form id="af" class="row" style="margin-bottom:14px"><input id="aq" placeholder="Cari judul anime..." value="${esc(a1||'')}" autocomplete="off" enterkeyhint="search"><button class="b k" aria-label="Cari"><i data-lucide="search"></i></button></form>`:''}<div id="aout"></div></section>`;
-  ic();
-  const out=$('#aout');
-  if(m==='cari'){
-    $('#af').onsubmit=e=>{
-      e.preventDefault();const v=$('#aq').value.trim();
-      if(!v){$('#aq').classList.add('er');toast('Isi judul anime dulu');return}
-      const h='#/anime/cari/'+encodeURIComponent(v);
-      if(location.hash===h)route();else location.hash=h;
-    };
-    if(!a1){out.innerHTML='<p>Ketik judul anime lalu cari.</p>';return}
-  }
-  out.innerHTML='<div class="sk"></div>';
-  try{
-    if(m==='jadwal'){
-      const j=await kget('/animasu?schedule=1');
-      if(id!==kreq)return;
-      let s=(j.data&&j.data.schedule)||j.schedule||{};
-      if(Array.isArray(s))s={Jadwal:s};
-      const days=Object.entries(s).filter(([,v])=>Array.isArray(v)&&v.length);
-      out.innerHTML=days.length?days.map(([k,v])=>`<div class="sec2">${esc(k==='All'?'Semua jadwal':k)} · ${v.length}</div><div class="kg">${v.map(aCard).join('')}</div>`).join(''):'<div class="err">Jadwal belum tersedia.</div>';
-      ic();return;
-    }
-    const path='/animasu?'+(m==='cari'?'search='+encodeURIComponent(a1):m+'=1&page='+pg);
-    const j=await kget(path);
-    if(id!==kreq)return;
-    const d=j.data&&typeof j.data==='object'?j.data:{};
-    const l=(Array.isArray(d.animeList)?d.animeList:Array.isArray(d.results)?d.results:Array.isArray(d.list)?d.list:arrOf(j)).filter(x=>x&&okU(x.link||x.url));
-    const base='#/anime/'+m+'/',pager=m!=='cari';
-    const prev=pager&&pg>1?`<a class="b sm" href="${base}${pg-1}"><i data-lucide="arrow-left"></i>Sebelumnya</a>`:'<span></span>';
-    if(!l.length){
-      out.innerHTML='<div class="err">'+(m==='cari'?'Tidak ada anime untuk “'+esc(a1)+'”. Coba kata kunci lain.':'Tidak ada anime ditemukan.')+'</div>'+(pager&&pg>1?`<div class="row pgr">${prev}<span></span></div>`:'');
-      ic();return;
-    }
-    out.innerHTML=(m==='cari'?`<p class="hint" style="margin-bottom:12px">${l.length} anime untuk “<b>${esc(a1)}</b>”</p>`:'')+`<div class="kg">${l.map(aCard).join('')}</div>`
-      +(pager?`<div class="row pgr">${prev}<span>Hal. ${pg}</span><a class="b sm" href="${base}${pg+1}">Berikutnya<i data-lucide="arrow-right"></i></a></div>`:'');
-    ic();
-  }catch(e){if(id===kreq){out.innerHTML=errBox(e.message);$('#xrt').onclick=route;ic()}}
-}
-async function adetail(u,id){
-  view.innerHTML=`<section class="pn"><a class="b sm" href="${esc(aBack)}"><i data-lucide="arrow-left"></i>Daftar anime</a><div id="aout"><div class="sk"></div></div></section>`;
-  ic();
-  const out=$('#aout');
-  if(!okU(u)){out.innerHTML='<div class="err">Link anime tidak valid.</div>';return}
-  try{
-    const d=await aGetDet(u);
-    if(id!==kreq)return;
-    const inf=d.info&&typeof d.info==='object'?d.info:{};
-    const rows=Object.entries(inf).filter(([,v])=>v!=null&&typeof v!=='object'&&String(v).trim()!=='');
-    const gn=(Array.isArray(d.genres)?d.genres:[]).map(g=>g&&typeof g==='object'?(g.name||g.title):g).filter(Boolean);
-    const cv=okU(d.image||d.thumbnail||d.poster),src=okU(d.url)||u;
-    const ttl=String(d.title||'Anime').replace(/\s+Sub(title)?\s+Indo(nesia)?\s*$/i,'');
-    const eps=epsOf(d),asc=epAsc(eps);
-    const lnk=x=>'#/anime/nonton/'+encodeURIComponent(epU(x))+'/'+encodeURIComponent(u);
-    const sin=strip(d.sinopsis||d.synopsis||d.description||'');
-    out.innerHTML=`<div class="adh">${cv?`<img src="${esc(cv)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<div class="g1"><h3>${esc(ttl)}</h3><p>${esc([inf.Status,inf.Tipe,inf.Studio].filter(Boolean).join(' · '))}</p>${d.rating!=null&&d.rating!==''?`<p style="margin-top:4px"><b style="color:var(--fg)">★ ${esc(d.rating)}</b>${d.totalEpisodes?' · '+esc(d.totalEpisodes)+' episode':''}</p>`:''}${gn.length?`<div class="gnr">${gn.map(g=>`<span>${esc(g)}</span>`).join('')}</div>`:''}</div></div>`
-      +(asc.length?`<div class="row" style="margin-bottom:14px"><a class="b k" style="flex:1" href="${esc(lnk(asc[0]))}"><i data-lucide="play"></i>${asc.length>1?'Mulai '+esc(epLbl(asc[0])):'Tonton'}</a>${asc.length>1?`<a class="b" style="flex:1" href="${esc(lnk(asc[asc.length-1]))}">Terbaru · ${esc(epLbl(asc[asc.length-1]))}</a>`:''}</div>`:'')
-      +(sin?`<details class="dt" open style="margin:0 0 14px"><summary>Sinopsis</summary><p>${esc(sin)}</p></details>`:'')
-      +(rows.length?`<table class="info">${rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>`:'')
-      +`<div class="sec2">Episode (${asc.length})</div>`
-      +(asc.length?`<div class="epg">${asc.map(x=>`<a href="${esc(lnk(x))}">${esc(epLbl(x))}</a>`).join('')}</div>`:'<div class="err" style="margin-top:0">Belum ada episode yang bisa ditonton.</div>')
-      +`<div class="row" style="margin-top:6px"><a class="b sm" href="${esc(src)}" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Buka sumber</a></div>`;
-    ic();
-  }catch(e){if(id===kreq){out.innerHTML=errBox(e.message);$('#xrt').onclick=route;ic()}}
-}
-async function anonton(eu,du,id){
-  const back=okU(du)?'#/anime/detail/'+encodeURIComponent(du):aBack;
-  view.innerHTML=`<section class="pn"><a class="b sm" href="${esc(back)}"><i data-lucide="arrow-left"></i>${okU(du)?'Detail anime':'Daftar anime'}</a><div id="aout"><div class="sk"></div></div></section>`;
-  ic();
-  const out=$('#aout');
-  if(!okU(eu)){out.innerHTML='<div class="err">Link episode tidak valid.</div>';return}
-  try{
-    const [j,d]=await Promise.all([kget('/animasu?stream='+encodeURIComponent(eu)),okU(du)?aGetDet(du).catch(()=>null):Promise.resolve(null)]);
-    if(id!==kreq)return;
-    const s=j.data&&typeof j.data==='object'?j.data:(j.result||{});
-    const srv=[];
-    const add=(l,x)=>{const u=okU(typeof x==='string'?x:x&&(x.url||x.link||x.src||x.embed||x.streamUrl));if(u&&!srv.some(z=>z.u===u))srv.push({l:(x&&typeof x==='object'&&(x.server||x.name||x.label||x.quality||x.title))||l,u})};
-    add('Server 1',s.streamUrl||s.stream||s.embed||s.url);
-    (Array.isArray(s.alternativeLinks)?s.alternativeLinks:Array.isArray(s.servers)?s.servers:[]).forEach(x=>add('Server '+(srv.length+1),x));
-    const info=s.episodeInfo||{};
-    const ttl=String(info.heading||info.title||'Nonton anime').replace(/^Nonton\s+/i,'').replace(/\s*•.*$/,'');
-    const eps=d?epsOf(d):[],asc=epAsc(eps),me=upath(eu),i=asc.findIndex(x=>upath(epU(x))===me);
-    const prv=i>0?asc[i-1]:null,nxt=i>=0&&i<asc.length-1?asc[i+1]:null;
-    const lnk=x=>'#/anime/nonton/'+encodeURIComponent(epU(x))+'/'+encodeURIComponent(du);
-    const player=u=>/\.(mp4|webm|m3u8)(\?|$)/i.test(u)?`<video controls playsinline src="${esc(u)}"></video>`:`<iframe src="${esc(u)}" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; encrypted-media" loading="lazy"></iframe>`;
-    const nav=`<div class="row pgr">${prv?`<a class="b sm" href="${esc(lnk(prv))}"><i data-lucide="arrow-left"></i>${esc(epLbl(prv))}</a>`:'<span></span>'}${srv.length?`<a class="b sm" id="aopen" href="${esc(srv[0].u)}" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Tab baru</a>`:''}${nxt?`<a class="b sm" href="${esc(lnk(nxt))}">${esc(epLbl(nxt))}<i data-lucide="arrow-right"></i></a>`:'<span></span>'}</div>`;
-    out.innerHTML=`<h3 style="font-size:15px;line-height:1.35;margin:16px 0 0;word-break:break-word">${esc(ttl)}</h3>`
-      +(srv.length?`<div class="ply" id="aply">${player(srv[0].u)}</div>`+(srv.length>1?`<div class="chips" id="asv" style="padding-top:8px">${srv.map((x,k)=>`<button type="button" class="chip${k?'':' on'}" data-k="${k}">${esc(x.l)}</button>`).join('')}</div>`:''):`<div class="err">Stream untuk episode ini belum tersedia.</div>`)
-      +nav
-      +(asc.length?`<div class="sec2">Episode lain (${asc.length})</div><div class="epg">${asc.map(x=>`<a href="${esc(lnk(x))}"${upath(epU(x))===me?' class="on"':''}>${esc(epLbl(x))}</a>`).join('')}</div>`:'')
-      +(srv.length?'<p class="hint" style="margin-top:10px">Kalau video tidak muncul, coba server lain atau buka di tab baru.</p>':`<div class="row" style="margin-top:10px"><a class="b sm" href="${esc(eu)}" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Buka halaman episode</a></div>`);
-    ic();
-    const sv=$('#asv');
-    if(sv)sv.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const x=srv[+b.dataset.k];if(!x)return;$$('button',sv).forEach(y=>y.classList.toggle('on',y===b));$('#aply').innerHTML=player(x.u);const o=$('#aopen');if(o)o.href=x.u};
-  }catch(e){if(id===kreq){out.innerHTML=errBox(e.message);$('#xrt').onclick=route;ic()}}
-}
-
-T.push(
-{id:'anime',c:'Anime',n:'Nonton Anime',i:'tv',kind:'anime',f:[]},
-{id:'randomanime',c:'Anime',n:'Random Anime',i:'shuffle',p:'/api/random/anime',kind:'rnd',f:[]},
-{id:'infogempa',c:'Info',n:'Info Gempa',i:'activity',p:'/tools/infogempa/',kind:'xauto',render:gempaR,f:[]},
-{id:'detiknews',c:'Info',n:'Detik News',i:'newspaper',p:'/api/detiknews',kind:'xauto',render:newsR(NWMAP.detik),f:[]},
-{id:'detik',c:'Info',n:'Detik Search',i:'search',p:'/api/detik',qk:'query',ph:'Cari berita, misal: gempa',kind:'srch',render:newsR(NWMAP.detik),f:[]},
-{id:'ffnews',c:'Info',n:'FF News',i:'flame',p:'/berita/ffnews/',kind:'xauto',render:newsR(NWMAP.ff),f:[]},
-{id:'lahelu',c:'Hiburan',n:'Lahelu',i:'smile',p:'/api/lahelu',ph:'Cari meme, misal: sad',kind:'lahelu',f:[]},
-{id:'soundeffect',c:'Hiburan',n:'Sound Effect',i:'volume-2',p:'/api/soundeffect',qk:'q',ph:'Cari sound, misal: sad',kind:'srch',render:sfxR,f:[]},
-{id:'randompap',c:'Hiburan',n:'Random Pap',i:'image',p:'/api/random/pap',kind:'rnd',f:[]}
-);
-CATS.push('Anime','Info','Hiburan');
-
-
 /* ===== menjalankan tool ===== */
 async function run(t,v){
   const qs=new URLSearchParams();
@@ -1606,11 +1231,6 @@ function tool(t){
   if(t.kind==='komik')return komik(t);
   if(t.kind==='stiker')return stiker(t);
   if(t.kind==='sholat')return sholat(t);
-  if(t.kind==='anime')return anime(t);
-  if(t.kind==='xauto')return xauto(t);
-  if(t.kind==='srch')return srch(t);
-  if(t.kind==='lahelu')return lahelu(t);
-  if(t.kind==='rnd')return rnd(t);
   view.innerHTML=`<section class="pn">${head(t)}<form id="fm">${t.f.map(fld).join('')}<button class="b p" id="go"><i data-lucide="play"></i>Proses</button></form><div id="out"></div></section>`;
   const fm=$('#fm'),out=$('#out');
   fm.onsubmit=async e=>{
@@ -2064,9 +1684,9 @@ async function bget(path,params,to){
   let tx='',j=null;try{tx=await r.text();j=JSON.parse(tx)}catch{}
   return{ok:r.ok,status:r.status,j,tx};
 }
-function xpost(url,fd,onp,ct){
+function xpost(url,fd,onp){
   return new Promise((res,rej)=>{
-    const x=new XMLHttpRequest();x.open('POST',url);x.timeout=TIMEOUT;if(ct)x.setRequestHeader('Content-Type',ct);
+    const x=new XMLHttpRequest();x.open('POST',url);x.timeout=TIMEOUT;
     x.upload.onprogress=e=>{if(e.lengthComputable)onp(e.loaded/e.total)};
     x.onload=()=>res({ok:x.status>=200&&x.status<300,status:x.status,tx:x.responseText});
     x.onerror=()=>rej(Object.assign(new Error('net'),{net:true}));
@@ -2090,94 +1710,6 @@ const bjudge=o=>{
   const m=bmsg(j);
   return{ok:!fail,j,msg:/akses langsung dari browser/i.test(m)?'Proxy /bot masih menolak fitur ini dari web (403). Izinkan dulu di file proxy PHP.':m||(fail?'Gagal (HTTP '+o.status+')':'Terkirim')};
 };
-
-/* ===== MP3 -> OGG (Opus) langsung di browser =====
-   decode (WebAudio) -> encode Opus (WebCodecs AudioEncoder) -> bungkus container Ogg (+CRC32) */
-const OGG=(()=>{
-  const te=new TextEncoder();
-  const T=new Uint32Array(256);
-  for(let i=0;i<256;i++){let r=(i<<24)>>>0;for(let k=0;k<8;k++)r=((r&0x80000000)?((r<<1)^0x04C11DB7):(r<<1))>>>0;T[i]=r}
-  const crc=b=>{let c=0;for(let i=0;i<b.length;i++)c=(((c<<8)^T[((c>>>24)^b[i])&255])>>>0);return c};
-  const page=(type,gp,ser,seq,pk)=>{
-    const seg=[];let len=0;
-    pk.forEach(p=>{let n=p.length;len+=n;while(n>=255){seg.push(255);n-=255}seg.push(n)});
-    const o=new Uint8Array(27+seg.length+len),v=new DataView(o.buffer);
-    o.set(te.encode('OggS'));o[5]=type;
-    v.setUint32(6,gp>>>0,true);v.setUint32(10,Math.floor(gp/4294967296)>>>0,true);
-    v.setUint32(14,ser,true);v.setUint32(18,seq,true);o[26]=seg.length;o.set(seg,27);
-    let q=27+seg.length;pk.forEach(x=>{o.set(x,q);q+=x.length});
-    v.setUint32(22,crc(o),true);return o;
-  };
-  const segs=p=>Math.floor(p.length/255)+1;
-  function mux(chunks,ch,pre,total){
-    const ser=(Math.random()*4294967295)>>>0,out=[];
-    const hd=new Uint8Array(19),hv=new DataView(hd.buffer);
-    hd.set(te.encode('OpusHead'));hd[8]=1;hd[9]=ch;hv.setUint16(10,pre,true);hv.setUint32(12,48000,true);hv.setUint16(16,0,true);hd[18]=0;
-    const vend=te.encode('KYYTools'),tg=new Uint8Array(8+4+vend.length+4),tv=new DataView(tg.buffer);
-    tg.set(te.encode('OpusTags'));tv.setUint32(8,vend.length,true);tg.set(vend,12);tv.setUint32(12+vend.length,0,true);
-    out.push(page(2,0,ser,0,[hd]),page(0,0,ser,1,[tg]));
-    let seq=2,cur=[],n=0,cum=0;
-    const flush=(last)=>{
-      if(!cur.length)return;
-      out.push(page(last?4:0,pre+Math.min(cum,total),ser,seq++,cur));cur=[];n=0;
-    };
-    chunks.forEach((c,i)=>{
-      const sg=segs(c.data);
-      if(n+sg>255)flush(false);
-      cur.push(c.data);n+=sg;cum+=c.n;
-      if(i===chunks.length-1)flush(true);
-    });
-    return new Blob(out,{type:'audio/ogg'});
-  }
-  async function encode(file,o){
-    o=o||{};
-    if(typeof AudioEncoder==='undefined'||typeof AudioData==='undefined')throw new Error('browser belum mendukung konversi OGG');
-    const OAC=window.OfflineAudioContext||window.webkitOfflineAudioContext;
-    if(!OAC)throw new Error('browser tidak bisa membaca audio');
-    let ab;
-    try{ab=await new OAC(1,1,48000).decodeAudioData(await file.arrayBuffer())}catch{throw new Error('file audio tidak bisa dibaca')}
-    if(!ab||!ab.length)throw new Error('audio kosong');
-    const ch=o.mono?1:Math.min(2,ab.numberOfChannels),N=ab.length;
-    const cfg={codec:'opus',sampleRate:48000,numberOfChannels:ch,bitrate:o.bps||(ch===1?64000:128000)};
-    const sup=await AudioEncoder.isConfigSupported(cfg);
-    if(!sup.supported)throw new Error('encoder Opus tidak tersedia di browser ini');
-    const src=[];for(let k=0;k<ab.numberOfChannels;k++)src.push(ab.getChannelData(k));
-    const mix=k=>{
-      if(ch===src.length)return src[k];
-      if(ch===1){const m=new Float32Array(N),c=src.length;for(let i=0;i<N;i++){let a=0;for(let j=0;j<c;j++)a+=src[j][i];m[i]=a/c}return m}
-      return src[Math.min(k,src.length-1)];
-    };
-    const data=[];for(let k=0;k<ch;k++)data.push(mix(k));
-    const chunks=[];let aerr=null,pre=312;
-    const enc=new AudioEncoder({
-      output:(k,meta)=>{
-        const b=new Uint8Array(k.byteLength);k.copyTo(b);
-        chunks.push({data:b,n:Math.round((k.duration||20000)*48/1000)});
-        const d=meta&&meta.decoderConfig&&meta.decoderConfig.description;
-        if(d&&chunks.length===1){try{const u=d.buffer?new Uint8Array(d.buffer,d.byteOffset,d.byteLength):new Uint8Array(d);if(String.fromCharCode(...u.subarray(0,8))==='OpusHead')pre=new DataView(u.buffer,u.byteOffset).getUint16(10,true)}catch{}}
-      },
-      error:e=>{aerr=e}
-    });
-    enc.configure(cfg);
-    const step=4800;
-    for(let i=0;i<N;i+=step){
-      if(aerr)break;
-      const n=Math.min(step,N-i),buf=new Float32Array(n*ch);
-      for(let k=0;k<ch;k++)buf.set(data[k].subarray(i,i+n),k*n);
-      const ad=new AudioData({format:'f32-planar',sampleRate:48000,numberOfFrames:n,numberOfChannels:ch,timestamp:Math.round(i/48000*1e6),data:buf});
-      enc.encode(ad);ad.close();
-      if(enc.encodeQueueSize>20){await new Promise(r=>setTimeout(r,0));if(o.onp)o.onp(i/N)}
-    }
-    await enc.flush();enc.close();
-    if(aerr)throw new Error('gagal encode Opus');
-    if(!chunks.length)throw new Error('hasil encode kosong');
-    const blob=mux(chunks,ch,pre,N);
-    return new File([blob],(file.name||'audio').replace(/\.[^.\/\\]+$/,'')+'.ogg',{type:'audio/ogg'});
-  }
-  return{encode,mux};
-})();
-const isOgg=f=>/\.(ogg|opus)$/i.test(f.name||'')||/ogg|opus/i.test(f.type||'');
-const fileB64=f=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(',')[1]||'');r.onerror=()=>rej(new Error('Gagal membaca file'));r.readAsDataURL(f)});
 
 /* respons format=json -> Blob webp */
 const webpOf=o=>{
@@ -3047,49 +2579,24 @@ function stiker(t){
     const ch=bcl.value.trim();
     if(!/whatsapp\.com\/channel\/[\w-]+|^\d+@newsletter$|^[\w-]{10,}$/i.test(ch)){bcl.classList.add('er');bcl.focus();toast('Isi link saluran yang benar');return}
     try{localStorage.setItem(CKEY,ch)}catch{}
-    const name=audio.name,old=bsd3.innerHTML,src=audio,ptt=$('#bpt').checked;
-    chBusy=true;bsd3.disabled=true;bsd3.innerHTML=SP+' Mengonversi...';ic();
-    let sent=false,msg='',up=src,note='';
-    /* 1) MP3 -> OGG (Opus) dulu. Gagal? kirim file asli. */
-    if(!isOgg(src)){
-      setRow(AROW,0,'','Mengonversi ke OGG... 0%');
-      try{
-        up=await OGG.encode(src,{mono:ptt,onp:x=>setRow(AROW,x,'','Mengonversi ke OGG... '+Math.round(x*100)+'%')});
-        note=' (OGG '+fsz(up.size)+')';
-      }catch(e){up=src;note=' (konversi OGG gagal: '+e.message+', file asli dikirim)'}
-      if(!alive())return;
-    }
-    bsd3.innerHTML=SP+' Mengirim...';ic();
+    const name=audio.name,old=bsd3.innerHTML;
+    const fd=new FormData();
+    fd.append('session',num);fd.append('channel',ch);
+    if($('#bpt').checked)fd.append('ptt','1');
+    fd.append(BOT.field,audio,name);
+    chBusy=true;bsd3.disabled=true;bsd3.innerHTML=SP+' Mengirim...';ic();
     setRow(AROW,0,'','Mengunggah... 0%');
-    const onp=x=>setRow(AROW,x<1?x:-1,'',x<1?'Mengunggah... '+Math.round(x*100)+'%':'Mengirim ke saluran...');
-    const qs=new URLSearchParams({session:num,channel:ch});if(ptt)qs.set('ptt','1');
-    const url=API+BOT.channel;
-    const how={
-      /* multipart (utama) */
-      form:()=>{const fd=new FormData();fd.append('session',num);fd.append('channel',ch);if(ptt)fd.append('ptt','1');fd.append(BOT.field,up,up.name);return xpost(url,fd,onp)},
-      /* body mentah audio */
-      raw:()=>xpost(url+'?'+qs,up,onp,up.type||'audio/ogg'),
-      /* JSON base64 */
-      json:async()=>xpost(url+'?'+qs,JSON.stringify({session:num,channel:ch,ptt:ptt?1:0,file:await fileB64(up)}),onp,'application/json')
-    };
-    const miss=r=>/file (audio )?(wajib|kosong|tidak ada|tidak diterima)|no file|missing file/i.test(r.msg||'');
-    let o=null,r=null;
+    let sent=false,msg='';
     try{
-      for(const m of ['form','raw','json']){
-        try{o=await how[m]()}catch(e){if(e.net)o={ok:false,status:0,net:true,tx:''};else throw e}
-        if(!alive())return;
-        r=bjudge(o);
-        /* ulangi cuma kalau server BALAS "file tidak ada" (bukan putus koneksi, biar tidak dobel kirim) */
-        if(r.ok||o.net||o.status===0||!miss(r))break;
-        setRow(AROW,-1,'','Server belum menerima file, mencoba cara lain...');
-      }
-      showRaw('saluran',{...o,j:r.j});
+      /* langsung ke API (POST), tidak lewat CORS proxy publik */
+      const o=await xpost(API+BOT.channel,fd,x=>setRow(AROW,x<1?x:-1,'',x<1?'Mengunggah... '+Math.round(x*100)+'%':'Mengonversi & mengirim ke saluran...'));
+      if(!alive())return;
+      const r=bjudge(o);showRaw('saluran',{...o,j:r.j});
       sent=r.ok&&!!r.j;
       if(sent){
         const cn=bfs(r.j,['name']);
-        msg='Terkirim ke '+(typeof cn==='string'?cn:'saluran')+(bfs(r.j,['confirmed'])===false?' (belum dikonfirmasi WhatsApp, cek salurannya)':'')+note;
-      }else if(r.ok)msg='Respons server kosong, cek salurannya';
-      else msg=r.msg+(miss(r)?' — server tetap tidak menerima file (cek upload_max_filesize / post_max_size PHP).':'');
+        msg='Terkirim ke '+(typeof cn==='string'?cn:'saluran')+(bfs(r.j,['confirmed'])===false?' (belum dikonfirmasi WhatsApp, cek salurannya)':'');
+      }else msg=r.ok?'Respons server kosong, cek salurannya':r.msg;
     }catch(e){
       msg=e.net?'Koneksi putus. Cek salurannya dulu sebelum kirim ulang.':e.message;
     }
@@ -3339,7 +2846,7 @@ document.addEventListener('toggle',e=>{
     if(b&&!b.textContent)b.textContent=(curAyat[d.dataset.i]||{}).tafsir||'';
   }
 },true);
-const setTheme=d=>{document.documentElement.classList.toggle('d',d);const m=$('meta[name=theme-color]');if(m)m.content=d?'#f5f2fc':'#090811'};
+const setTheme=d=>{document.documentElement.classList.toggle('d',d);const m=$('meta[name=theme-color]');if(m)m.content=d?'#edf4fc':'#07111f'};
 $('#theme').onclick=()=>{const d=!document.documentElement.classList.contains('d');setTheme(d);try{localStorage.setItem('kyy-theme',d?'light':'dark')}catch{}};
 try{if(localStorage.getItem('kyy-theme')==='light')setTheme(true)}catch{}
 const bgVideo=$('#bg-video'),soundToggle=$('#sound-toggle');
