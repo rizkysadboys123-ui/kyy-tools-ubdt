@@ -1532,7 +1532,28 @@ async function anonton(eu,du,id){
   }catch(e){if(id===kreq){out.innerHTML=errBox(e.message);$('#xrt').onclick=route;ic()}}
 }
 
+const genericSearchR=(j,out)=>{
+  const a=arrOf(j).filter(x=>x&&typeof x==='object');
+  const val=v=>typeof v==='string'||typeof v==='number'?String(v):'';
+  out.innerHTML=a.length?a.map((x,i)=>{
+    const title=val(x.title||x.name||x.filename||x.song||x.artist||x.text)||'Hasil '+(i+1);
+    const url=okU(x.url||x.link||x.download||x.mp3);
+    const meta=Object.entries(x).filter(([k,v])=>!['title','name','filename','song','artist','text','url','link','download','mp3'].includes(k)&&['string','number','boolean'].includes(typeof v)).slice(0,4).map(([k,v])=>`<span>${esc(k)}: ${esc(v)}</span>`).join(' · ');
+    return `<div class="li"><i data-lucide="file-text"></i><div class="g1"><b>${esc(title)}</b>${meta?`<p class="hint">${meta}</p>`:''}</div>${url?`<a class="b sm" href="${esc(url)}" target="_blank" rel="noopener"><i data-lucide="external-link"></i></a>`:''}</div>`;
+  }).join(''):'<div class="err">Tidak ada hasil.</div>';
+  return a.length;
+};
 T.push(
+/* Nexa API additions from the user's endpoint screenshots */
+{id:'fakeffsquad',c:'Generator',n:'Fake FF Squad',i:'users',p:'/api/fakeff4/',kind:'img',f:[{k:'nickname1',l:'Nickname pemain 1',ph:'Player 1'},{k:'nickname2',l:'Nickname pemain 2',ph:'Player 2'},{k:'nickname3',l:'Nickname pemain 3',ph:'Player 3'},{k:'nickname4',l:'Nickname pemain 4',ph:'Player 4'}]},
+{id:'fakeffquintet',c:'Generator',n:'Fake FF Quintet',i:'users',p:'/api/fakeff5/',kind:'img',f:[{k:'nickname1',l:'Nickname pemain 1',ph:'Player 1'},{k:'nickname2',l:'Nickname pemain 2',ph:'Player 2'},{k:'nickname3',l:'Nickname pemain 3',ph:'Player 3'},{k:'nickname4',l:'Nickname pemain 4',ph:'Player 4'},{k:'nickname5',l:'Nickname pemain 5',ph:'Player 5'}]},
+{id:'bratcanvas',c:'Generator',n:'Brat Canvas',i:'image',p:'/api/canvas/brat',kind:'img',f:[{k:'text',l:'Teks',ph:'Masukkan teks untuk Brat'}]},
+{id:'bratvidcanvas',c:'Generator',n:'Bratvid Canvas',i:'video',p:'/api/canvas/bratvid',kind:'json',parse:P.gen,f:[{k:'text',l:'Teks',ph:'Masukkan teks untuk video Brat'}]},
+{id:'drakememe',c:'Generator',n:'Drake Meme',i:'image',p:'/drakmeme',kind:'img',f:[{k:'text1',l:'Teks bagian atas',ph:'Pilihan pertama'},{k:'text2',l:'Teks bagian bawah',ph:'Pilihan kedua'}]},
+{id:'mcpdlsearch',c:'Tools',n:'MCPDL Search',i:'search',p:'/api/mcpdl/',qk:'query',ph:'Cari add-on, mod, skin, texture, atau map Minecraft',kind:'srch',render:genericSearchR,f:[]},
+{id:'ytsearch',c:'Tools',n:'YouTube Search',i:'youtube',p:'/tools/ytsearch',qk:'q',ph:'Cari video YouTube',kind:'srch',render:genericSearchR,f:[]},
+{id:'lyricget',c:'Tools',n:'Lyric Get',i:'music',p:'/api/lyric',kind:'json',parse:P.gen,f:[{k:'url',l:'URL halaman lirik',t:LK,ph:'https://...'}]},
+{id:'lyricsearch',c:'Tools',n:'Lyric Search',i:'search',p:'/api/lyric',qk:'q',ph:'Cari judul lagu, penyanyi, atau potongan lirik',kind:'srch',render:genericSearchR,f:[]},
 {id:'anime',c:'Anime',n:'Nonton Anime',i:'tv',kind:'anime',f:[]},
 {id:'randomanime',c:'Anime',n:'Random Anime',i:'shuffle',p:'/api/random/anime',kind:'rnd',f:[]},
 {id:'infogempa',c:'Info',n:'Info Gempa',i:'activity',p:'/tools/infogempa/',kind:'xauto',render:gempaR,f:[]},
