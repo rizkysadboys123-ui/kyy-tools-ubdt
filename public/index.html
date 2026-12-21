@@ -1187,7 +1187,9 @@ const T=[
 {id:'pngtojpg',c:'Tools',n:'PNG to JPG',i:'file-image',p:'/api/pngtojpg/',kind:'img',f:[{k:'url',l:'Gambar PNG',t:IMG,acc:'image/png'}]},
 {id:'ampreset',c:'Tools',n:'AM Preset',i:'sliders-horizontal',p:'/api/ampreset',kind:'json',parse:P.amp,f:[{k:'url',l:'Link TikTok preset',t:LK,ph:'https://vt.tiktok.com/...'}]},
 {id:'wink',c:'Tools',n:'Wink HD',i:'sparkles',p:'/api/wink',kind:'json',parse:P.wink,f:[{k:'url',l:'Gambar',t:IMG}]},
-{id:'ngl',c:'Tools',n:'NGL',i:'send',p:'/tools/nglspam/',kind:'json',parse:P.gen,f:[{k:'url',l:'Link NGL',t:LK,ph:'https://ngl.link/username'},{k:'pesan',l:'Pesan',ph:'hallo'},{k:'jumlah',l:'Jumlah',d:'1',im:'numeric'}]},
+{id:'fotolive',c:'Tools',n:'MP4 to Foto Live',i:'video',p:'/api/fotolive/',kind:'json',parse:P.gen,f:[{k:'url',l:'Link video MP4',t:LK,ph:'https://...'}]},
+{id:'suno',c:'AI',n:'Suno AI Music',i:'music-2',p:'/api/suno/',kind:'json',parse:P.gen,f:[{k:'key',l:'API Key Nexa',secret:1,ph:'Tempel API Key Nexa'},{k:'prompt',l:'Deskripsi musik',ph:'Musik pop ceria dengan gitar akustik'},{k:'title',l:'Judul',ph:'Judul lagu',opt:1},{k:'style',l:'Style musik',ph:'Pop, acoustic',opt:1},{k:'instrument',l:'Instrumental',t:'sel',o:['false','true'],opt:1}]},
+
 {id:'uploader',c:'Tools',n:'Uploader',i:'cloud-upload',kind:'uploader',f:[]},
 {id:'stiker',c:'Bot',n:'Bot Stiker WA',i:'sticker',kind:'stiker',f:[]},
 {id:'mp3toch',c:'Bot',n:'MP3 ke Saluran',i:'megaphone',kind:'stiker',mode:'ch',f:[]}
@@ -1548,7 +1550,7 @@ CATS.push('Anime','Info','Hiburan');
 async function run(t,v){
   const qs=new URLSearchParams();
   Object.entries(t.x||{}).forEach(([k,val])=>qs.set(k,val));
-  t.f.forEach(f=>{if(v[f.k]){qs.set(f.k,v[f.k]);if(f.al)qs.set(f.al,v[f.k])}});
+  t.f.forEach(f=>{if(v[f.k]!==undefined&&v[f.k]!=='' ){qs.set(f.k,v[f.k]);if(f.al)qs.set(f.al,v[f.k])}});
   const url=API+t.p+'?'+qs;
   let r;
   try{r=await smart(url)}
@@ -1614,11 +1616,11 @@ function showImg(b,t,box,src){
 /* ===== halaman ===== */
 function fld(f){
   const id='f_'+f.k;let inp,ex='';
-  if(f.t==='sel')inp=`<select id="${id}">${f.o.map(o=>`<option>${o}</option>`).join('')}</select>`;
-  else{const v=typeof f.d==='function'?f.d():(f.d||'');inp=`<input id="${id}" value="${esc(v)}" placeholder="${esc(f.ph||(f.up?'Upload gambar dulu':f.t===IMG?'https://... atau upload':''))}"${f.up?' readonly':''}${f.im?` inputmode="${f.im}"`:''} autocomplete="off" autocapitalize="off" spellcheck="false">`}
+  if(f.t==='sel')inp=`<select id="${id}">${f.o.map(o=>`<option value="${esc(o)}">${esc(o==='true'?'Ya':o==='false'?'Tidak':o)}</option>`).join('')}</select>`;
+  else{const v=typeof f.d==='function'?f.d():(f.d||'');inp=`<input id="${id}" type="${f.secret?'password':'text'}" value="${esc(v)}" placeholder="${esc(f.ph||(f.up?'Upload gambar dulu':f.t===IMG?'https://... atau upload':''))}"${f.up?' readonly':''}${f.im?` inputmode="${f.im}"`:''} autocomplete="off" autocapitalize="off" spellcheck="false">`}
   if(f.t===IMG)ex=`<button type="button" class="b ${f.up?'k ':''}sm" data-up="${f.k}"${f.acc?` data-acc="${f.acc}"`:''}><i data-lucide="upload"></i>Upload</button>`;
   if(f.t===LK)ex=`<button type="button" class="b sm" data-paste="${f.k}"><i data-lucide="clipboard-paste"></i>Tempel</button>`;
-  return `<div class="fl"><label>${esc(f.l)}${f.opt?' <span class="opt">(opsional)</span>':''}</label><div class="row">${inp}${ex}</div>${f.t===IMG?`<div class="pv" id="pv_${f.k}"></div>`:''}</div>`;
+  return `<div class="fl"><label>${esc(f.l)}${f.opt?' <span class="opt">(opsional)</span>':''}</label><div class="row">${inp}${ex}</div>${f.secret?'<p class="hint">Salin API Key dari akun Nexa. Key hanya dipakai saat permintaan ini dan tidak disimpan oleh KYY.</p>':''}${f.t===IMG?`<div class="pv" id="pv_${f.k}"></div>`:''}</div>`;
 }
 const head=t=>`<button class="b sm" data-back><i data-lucide="arrow-left"></i>Kembali</button><div class="th"><div class="ib"><i data-lucide="${t.i}"></i></div><div><h2>${esc(t.n)}</h2><p>${esc(t.c)}</p></div></div>`;
 function tool(t){
